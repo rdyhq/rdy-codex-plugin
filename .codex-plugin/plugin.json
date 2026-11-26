@@ -1,0 +1,46 @@
+{
+  "name": "rdy",
+  "version": "0.3.0",
+  "description": "Connect OpenAI Codex to your local rdy store (rdy >= 0.54.0): draft plans, record decisions, clear tensions, and open proposals while keeping approval human-only.",
+  "author": {
+    "name": "rdy",
+    "url": "https://getrdy.dev"
+  },
+  "homepage": "https://getrdy.dev",
+  "repository": "https://github.com/rdyhq/rdy-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rdy",
+    "decisions",
+    "planning",
+    "specifications",
+    "mcp",
+    "codex",
+    "governance"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "rdy",
+    "shortDescription": "Draft plans, record decisions, and open proposals in rdy (>= 0.54.0). Only you approve.",
+    "longDescription": "Connect OpenAI Codex CLI and Codex Desktop to your local rdy (>= 0.54.0) store over stdio MCP (rdy mcp). Ships rdy:rdy-start, rdy:rdy-loop, and rdy:rdy-doctor skills for structured briefings, tension checks, kungfu ruleset verification, and human-only approvals, plus an opt-in local PreToolUse guard.",
+    "developerName": "rdy",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://getrdy.dev",
+    "privacyPolicyURL": "https://getrdy.dev/privacy",
+    "defaultPrompt": [
+      "Check my rdy setup with rdy:rdy-doctor",
+      "Initialize an rdy store and draft a first proposal with rdy:rdy-start",
+      "Use rdy:rdy-loop to update our plan, clear tensions, and open a proposal"
+    ],
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": [],
+    "brandColor": "#111111"
+  }
+}

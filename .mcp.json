@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rdy": {
+      "command": "rdy",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
